@@ -1,0 +1,127 @@
+/* estilos.css */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Corpo do site */
+body {
+  background-color: #f4f7f2;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1600&auto=format&fit=crop') 
+              center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+header .hero h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+header .hero p {
+  font-size: 1.3rem;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Botão principal */
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 35px;
+  background-color: #4CAF50;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #2e7d32;
+}
+
+/* Seções */
+section {
+  padding: 80px 10%;
+}
+
+/* Sobre nós */
+.sobre {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+.sobre img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* Títulos */
+h2 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  color: #388e3c;
+  margin-bottom: 15px;
+}
+
+/* Rodapé */
+footer {
+  background-color: #1b1b1b;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* Responsividade */
+@media(max-width: 768px){
+  header .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  header .hero p {
+    font-size: 1rem;
+  }
+}
